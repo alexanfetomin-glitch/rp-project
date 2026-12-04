@@ -1,0 +1,60 @@
+name: MEDIUM RP Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - android-apk
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Prepare Capacitor
+        run: |
+          mkdir -p www
+          echo '<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"></head><body></body></html>' > www/index.html
+          npm init -y
+          npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
+
+      - name: Configure Android App
+        run: |
+          cat > capacitor.config.json <<'EOF'
+          {
+            "appId": "com.mediumrp.game",
+            "appName": "MEDIUM RP",
+            "webDir": "www",
+            "server": {
+              "url": "https://rp-project-theta.vercel.app",
+              "cleartext": false
+            }
+          }
+          EOF
+          npx cap add android
+
+      - name: Build APK
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: MEDIUM-RP-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
