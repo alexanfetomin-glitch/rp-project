@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220">
+  <rect width="600" height="220" rx="24" fill="#080809"/>
+  <path d="M55 65 L95 65 L120 110 L145 65 L185 65 L185 155 L150 155 L150 110 L120 155 L90 110 L90 155 L55 155 Z" fill="#e52b3b"/>
+  <text x="215" y="112" fill="#ffffff" font-family="Arial" font-size="49" font-weight="900">MEDIUM</text>
+  <text x="218" y="151" fill="#e52b3b" font-family="Arial" font-size="27" font-weight="700" letter-spacing="12">ROLEPLAY</text>
+  <text x="218" y="180" fill="#777777" font-family="Arial" font-size="12" letter-spacing="5">YOUR STORY BEGINS HERE</text>
+</svg>
