@@ -13,7 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AVERO RP — Realistic Roleplay",
+  applicationName: "AVERO RP",
+  manifest: "/manifest.json",
+  appleWebApp: { capable: true, title: "AVERO RP", statusBarStyle: "black-translucent" },
+  title: "AVERO RP",
   description: "AVERO — реалистичный мир RolePlay. Создай персонажа и начни свою историю.",
 };
 

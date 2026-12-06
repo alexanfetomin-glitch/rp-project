@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "AVERO RP",
+  "short_name": "AVERO RP",
+  "description": "AVERO RP — реалистичный мир RolePlay",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090a0b",
+  "theme_color": "#090a0b",
+  "icons": [
+    {
+      "src": "/avero-city-hero.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
