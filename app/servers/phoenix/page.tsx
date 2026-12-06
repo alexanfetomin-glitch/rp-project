@@ -4,7 +4,7 @@ export default function PhoenixPage() {
     <main className="min-h-screen bg-[#080808] text-white">
       <header className="flex items-center justify-between border-b border-white/10 px-6 py-5">
         <a href="/" className="text-2xl font-black tracking-widest">
-          RP <span className="text-red-600">PROJECT</span>
+          <span className="text-white">A</span><span className="text-red-600">VERO</span>
         </a>
         <a href="/" className="text-sm text-red-400 hover:text-white">
           ← НА ГЛАВНУЮ
@@ -15,7 +15,7 @@ export default function PhoenixPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_#65101055,_transparent_70%)]" />
         <div className="relative">
           <p className="mb-4 text-xs font-bold tracking-[0.5em] text-red-500">
-            RP PROJECT PRESENTS
+            AVERO PRESENTS
           </p>
           <h1 className="text-6xl font-black tracking-[0.15em] sm:text-8xl">
             PHOENIX
@@ -66,7 +66,7 @@ export default function PhoenixPage() {
       </section>
 
       <footer className="border-t border-white/10 px-6 py-8 text-center text-xs text-gray-600">
-        © 2026 RP PROJECT. PHOENIX SERVER.
+        © 2026 AVERO. PHOENIX WORLD.
       </footer>
     </main>
   );

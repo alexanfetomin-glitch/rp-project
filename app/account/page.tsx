@@ -21,8 +21,9 @@ export default function AccountPage() {
 
   useEffect(() => {
     async function loadAccount() {
-      const { data: { user }, error: userError } =
-        await supabase.auth.getUser();
+      const { data: { session }, error: userError } =
+        await supabase.auth.getSession();
+      const user = session?.user;
 
       if (userError || !user) {
         window.location.href = "/login";
@@ -47,26 +48,31 @@ export default function AccountPage() {
         setAvatarUrl(data.avatar_url || "");
       }
 
-      const { data: stats } = await supabase
-      .from("player_stats")
-      .select("level, balance, playtime_minutes")
-      .eq("player_id", user.id)
-      .maybeSingle();
+      const [statsResult, historyResult] = await Promise.all([
+  supabase
+    .from("player_stats")
+    .select("level, balance, playtime_minutes")
+    .eq("player_id", user.id)
+    .maybeSingle(),
 
-    if (stats) {
-      setLevel(stats.level);
-      setBalance(stats.balance);
-      setPlaytimeMinutes(stats.playtime_minutes ?? 0);
-    }
+  supabase
+    .from("player_transactions")
+    .select("id, amount, transaction_type, description, created_at")
+    .eq("player_id", user.id)
+    .order("created_at", { ascending: false })
+    .limit(10)
+]);
 
-    const { data: history } = await supabase
-      .from("player_transactions")
-      .select("id, amount, transaction_type, description, created_at")
-      .eq("player_id", user.id)
-      .order("created_at", { ascending: false })
-      .limit(10);
+const stats = statsResult.data;
+const history = historyResult.data;
 
-    setTransactions(history || []);
+if (stats) {
+  setLevel(stats.level);
+  setBalance(stats.balance);
+  setPlaytimeMinutes(stats.playtime_minutes ?? 0);
+}
+
+setTransactions(history || []);
 
     setLoading(false);
     }
@@ -188,7 +194,7 @@ export default function AccountPage() {
       </div>
       <div className="max-w-3xl mx-auto">
         <h1 className="text-3xl font-bold mb-8">
-          RP <span className="text-red-600">PROJECT</span>
+          <span className="text-white">A</span><span className="text-red-600">VERO</span>
         </h1>
 
         <section className="rounded-2xl border border-red-900/50 bg-[#151515] p-6">

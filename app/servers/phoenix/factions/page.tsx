@@ -51,7 +51,7 @@ export default function PhoenixFactionsPage() {
       <div className="mx-auto max-w-6xl">
         <header className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-6">
           <Link href="/" className="text-2xl font-black tracking-widest">
-            RP <span className="text-red-600">PROJECT</span>
+            <span className="text-white">A</span><span className="text-red-600">VERO</span>
           </Link>
           <Link href="/servers/phoenix" className="text-sm font-bold text-red-400">
             ← НАЗАД К PHOENIX
@@ -95,7 +95,7 @@ export default function PhoenixFactionsPage() {
         </section>
 
         <footer className="border-t border-white/10 py-8 text-center text-xs text-gray-600">
-          © 2026 RP PROJECT — PHOENIX FACTIONS
+          © 2026 AVERO — PHOENIX FACTIONS
         </footer>
       </div>
     </main>

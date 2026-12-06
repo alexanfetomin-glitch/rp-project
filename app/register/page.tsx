@@ -55,7 +55,7 @@ export default function RegisterPage() {
         className="w-full max-w-md rounded-2xl border border-red-900/50 bg-[#111] p-7 space-y-5"
       >
         <h1 className="text-3xl font-bold text-center">
-          RP <span className="text-red-600">PROJECT</span>
+          <span className="text-white">A</span><span className="text-red-600">VERO</span>
         </h1>
 
         <p className="text-center text-gray-400">

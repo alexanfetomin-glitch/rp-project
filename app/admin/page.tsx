@@ -85,7 +85,7 @@ export default function AdminPage() {
     <main className="min-h-screen bg-[#090909] text-white p-6">
       <div className="max-w-5xl mx-auto">
         <h1 className="text-3xl font-bold mb-8">
-          RP <span className="text-red-600">PROJECT</span>
+          <span className="text-white">A</span><span className="text-red-600">VERO</span>
         </h1>
 
         <section className="border border-red-900 rounded-2xl bg-[#151515] p-6">
