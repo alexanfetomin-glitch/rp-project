@@ -49,13 +49,13 @@ export default function Home() {
         <div className="hero-content">
           <div className="eyebrow"><span></span> REALISTIC ROLEPLAY EXPERIENCE</div>
           <h1>ТВОЯ ИСТОРИЯ.<br /><em>ТВОИ ПРАВИЛА.</em></h1>
-          <p>Добро пожаловать в AVERO — мир, где каждое решение имеет значение. Создай персонажа, найди своё место в городе и начни собственную историю.</p>
+          <p>Добро пожаловать в AVERO RP — мир, где каждое решение имеет значение. Создай персонажа, найди своё место в городе и начни собственную историю.</p>
           <div className="hero-actions">
             <a className="button button-red" href="#servers">ВЫБРАТЬ СЕРВЕР <b>↗</b></a>
             <a className="button button-outline" href="#about">О ПРОЕКТЕ</a>
           </div>
         </div>
-        <div className="hero-bottom"><span>OPEN WORLD · ROLEPLAY · COMMUNITY</span><span>01 / AVERO WORLD</span></div>
+        <div className="hero-bottom"><span>OPEN WORLD · ROLEPLAY · COMMUNITY</span><span>01 / AVERO RP WORLD</span></div>
       </section>
 
       <section className="section servers-section" id="servers">
@@ -83,7 +83,7 @@ export default function Home() {
       </section>
 
       <section className="about-section" id="about">
-        <div className="about-label">О ПРОЕКТЕ / AVERO</div>
+        <div className="about-label">О ПРОЕКТЕ / AVERO RP</div>
         <div className="about-copy">
           <h2>НЕ ПРОСТО ИГРА.<br /><span>ТВОЯ НОВАЯ ЖИЗНЬ.</span></h2>
           <p>AVERO — это пространство для историй, которые создают сами игроки. Развивай персонажа, знакомься, открывай бизнес, вступай во фракции и влияй на жизнь города.</p>
@@ -95,7 +95,7 @@ export default function Home() {
       <footer className="site-footer" id="news">
         <a className="footer-brand" href="/">AVERO<span>.</span></a>
         <span>ТВОЯ ИСТОРИЯ НАЧИНАЕТСЯ ЗДЕСЬ.</span>
-        <span>© 2026 AVERO. ALL RIGHTS RESERVED.</span>
+        <span>© 2026 AVERO RP. ALL RIGHTS RESERVED.</span>
       </footer>
     </main>
   );

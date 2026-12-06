@@ -15,7 +15,7 @@ export default function PhoenixPage() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_#65101055,_transparent_70%)]" />
         <div className="relative">
           <p className="mb-4 text-xs font-bold tracking-[0.5em] text-red-500">
-            AVERO PRESENTS
+            AVERO RP PRESENTS
           </p>
           <h1 className="text-6xl font-black tracking-[0.15em] sm:text-8xl">
             PHOENIX
@@ -66,7 +66,7 @@ export default function PhoenixPage() {
       </section>
 
       <footer className="border-t border-white/10 px-6 py-8 text-center text-xs text-gray-600">
-        © 2026 AVERO. PHOENIX WORLD.
+        © 2026 AVERO RP. PHOENIX WORLD.
       </footer>
     </main>
   );

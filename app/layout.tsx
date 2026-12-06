@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AVERO — Realistic Roleplay",
+  title: "AVERO RP — Realistic Roleplay",
   description: "AVERO — реалистичный мир RolePlay. Создай персонажа и начни свою историю.",
 };
 

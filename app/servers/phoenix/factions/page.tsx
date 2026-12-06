@@ -95,7 +95,7 @@ export default function PhoenixFactionsPage() {
         </section>
 
         <footer className="border-t border-white/10 py-8 text-center text-xs text-gray-600">
-          © 2026 AVERO — PHOENIX FACTIONS
+          © 2026 AVERO RP — PHOENIX FACTIONS
         </footer>
       </div>
     </main>
