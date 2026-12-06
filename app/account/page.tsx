@@ -48,6 +48,10 @@ export default function AccountPage() {
         setAvatarUrl(data.avatar_url || "");
       }
 
+      setLoading(false);
+
+
+
       const [statsResult, historyResult] = await Promise.all([
   supabase
     .from("player_stats")
@@ -73,8 +77,6 @@ if (stats) {
 }
 
 setTransactions(history || []);
-
-    setLoading(false);
     }
 
     loadAccount();
